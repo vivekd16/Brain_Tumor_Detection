@@ -10,6 +10,8 @@ pinned: false
 
 # Brain Tumor MRI Detection
 
+**[🚀 Try the Live Gradio Demo on Hugging Face](https://huggingface.co/spaces/Vivek6041/Brain_Tumor_Detection)**
+
 This project classifies brain MRI images into four classes:
 
 - glioma
