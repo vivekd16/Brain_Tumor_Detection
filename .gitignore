@@ -19,6 +19,9 @@ gradio-app.log
 # Datasets
 brain-tumor-mri-dataset/
 
+#models
+/models/
+
 
 # OS generated files
 .DS_Store
