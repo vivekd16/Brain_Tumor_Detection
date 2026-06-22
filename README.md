@@ -1,3 +1,13 @@
+---
+title: Brain Tumor Detection
+emoji: 🧠
+colorFrom: red
+colorTo: yellow
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
 # Brain Tumor MRI Detection
 
 This project classifies brain MRI images into four classes:
