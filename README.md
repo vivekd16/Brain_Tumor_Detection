@@ -12,6 +12,8 @@ pinned: false
 
 **[🚀 Try the Live Gradio Demo on Hugging Face](https://huggingface.co/spaces/Vivek6041/Brain_Tumor_Detection)**
 
+*Note: You can try out the interface and access the trained model files directly from the Hugging Face Space linked above.*
+
 This project classifies brain MRI images into four classes:
 
 - glioma
